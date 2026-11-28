@@ -113,4 +113,4 @@ Strategic Asset Allocation
 40%  Solar Cold Storage Infrastructure Deployment
 25% Marketplace Software & Technology Optimization
 20% —Logistics Fleet & Supply Chain Coordination
-15%  Farmer Acquisition, Onboarding, and Field Trainin
+15%  Farmer Acquisition, Onboarding, and Field Training
